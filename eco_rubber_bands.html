@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaturaBands - Natural Rubber Bands for Kids & Women</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+            color: #2c3e3f;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #a8e6cf 0%, #dcedc1 100%);
+            padding: 100px 20px 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #2c3e3f;
+            margin-bottom: 20px;
+            font-weight: 700;
+            position: relative;
+        }
+
+        .hero .subheadline {
+            font-size: 1.5rem;
+            color: #4a6363;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #5a7575;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: #5a9e7a;
+            color: white;
+            padding: 18px 45px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(90, 158, 122, 0.3);
+        }
+
+        .cta-primary:hover {
+            background: #4a8e6a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(90, 158, 122, 0.4);
+        }
+
+        /* Brand Story */
+        .brand-story {
+            padding: 80px 20px;
+            background: #fff;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            color: #2c3e3f;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .brand-story p {
+            font-size: 1.15rem;
+            color: #5a7575;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+
+        /* Benefits */
+        .benefits {
+            padding: 80px 20px;
+            background: #f8faf9;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .benefit-card {
+            text-align: center;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .benefit-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.4rem;
+            color: #2c3e3f;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .benefit-card p {
+            color: #5a7575;
+            font-size: 1rem;
+        }
+
+        /* Sizes Section */
+        .sizes {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .sizes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .size-card {
+            background: linear-gradient(135deg, #a8e6cf 0%, #c8e6c9 100%);
+            padding: 35px 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .size-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(168, 230, 207, 0.4);
+        }
+
+        .size-name {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2c3e3f;
+            margin-bottom: 10px;
+        }
+
+        .size-label {
+            font-size: 1.1rem;
+            color: #4a6363;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .size-use {
+            font-size: 0.95rem;
+            color: #5a7575;
+            line-height: 1.5;
+        }
+
+        /* Trust Sections */
+        .trust-section {
+            padding: 80px 20px;
+        }
+
+        .trust-parents {
+            background: #fff9f0;
+        }
+
+        .trust-women {
+            background: #f0f8ff;
+        }
+
+        .trust-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .trust-points {
+            margin-top: 40px;
+        }
+
+        .trust-point {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .trust-point:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .trust-icon {
+            font-size: 2rem;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .trust-text h4 {
+            font-size: 1.2rem;
+            color: #2c3e3f;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .trust-text p {
+            color: #5a7575;
+            font-size: 1rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .testimonial-card {
+            background: #f8faf9;
+            padding: 35px;
+            border-radius: 15px;
+            border-left: 4px solid #5a9e7a;
+        }
+
+        .testimonial-text {
+            font-size: 1.05rem;
+            color: #4a6363;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #2c3e3f;
+            font-size: 1rem;
+        }
+
+        .testimonial-role {
+            color: #7a9a9a;
+            font-size: 0.9rem;
+        }
+
+        /* Pricing */
+        .pricing {
+            padding: 80px 20px;
+            background: #f8faf9;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #e0e8e8;
+            transition: all 0.3s ease;
+        }
+
+        .pricing-card:hover {
+            border-color: #5a9e7a;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .pricing-card.featured {
+            border-color: #5a9e7a;
+            background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+            position: relative;
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #5a9e7a;
+            color: white;
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .package-name {
+            font-size: 1.5rem;
+            color: #2c3e3f;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .package-price {
+            font-size: 2.5rem;
+            color: #5a9e7a;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .package-desc {
+            color: #7a9a9a;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+        }
+
+        .package-features {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .package-features li {
+            color: #5a7575;
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            list-style: none;
+        }
+
+        .package-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #5a9e7a;
+            font-weight: bold;
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: white;
+            color: #5a9e7a;
+            padding: 12px 35px;
+            border: 2px solid #5a9e7a;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: #5a9e7a;
+            color: white;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e3f;
+            color: white;
+            padding: 60px 20px 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: #a8e6cf;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-section a {
+            color: #b8c8c8;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #a8e6cf;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #4a5e5e;
+            color: #8a9a9a;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero .subheadline {
+                font-size: 1.2rem;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Gentle on Hair. Kind to Earth.</h1>
+            <p class="subheadline">Natural rubber bands designed for everyday comfort</p>
+            <p class="description">Pure, toxin-free, and biodegradable. The soft stretch your family deserves, without compromising the planet.</p>
+            <a href="#pricing" class="cta-primary">Shop Our Collection</a>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="brand-story">
+        <div class="container">
+            <h2 class="section-title">Our Story</h2>
+            <p>We started NaturaBands because we believe everyday essentials shouldn't come with compromise. After years of using rubber bands that pulled hair, irritated skin, and ended up in landfills, we knew there had to be a better way.</p>
+            <p>Today, we craft every band from 100% natural rubber, free from synthetic dyes and harsh chemicals. What you get is simple: a product that's safe for your family, gentle on hair, and returns to the earth when you're done with it.</p>
+            <p>Because the little things matter. And they should be kind.</p>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">Why Choose Natural?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌿</div>
+                    <h3>100% Natural Material</h3>
+                    <p>Made from pure natural rubber, harvested sustainably. No synthetics, no plastics, no compromises.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">♻️</div>
+                    <h3>Eco-Friendly & Biodegradable</h3>
+                    <p>Returns to the earth naturally. Every band is a small step toward reducing plastic waste in your home.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤲</div>
+                    <h3>Safe for Skin & Hair</h3>
+                    <p>Toxin-free and hypoallergenic. Gentle enough for sensitive scalps and delicate children's hair.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Soft Stretch, Long Lasting</h3>
+                    <p>Superior elasticity that holds firmly without pulling or breaking. Designed to last through daily use.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎨</div>
+                    <h3>No Toxic Colors</h3>
+                    <p>Natural earth tones, no synthetic dyes. What you see is the authentic color of natural rubber.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✨</div>
+                    <h3>Everyday Friendly</h3>
+                    <p>From school mornings to craft projects to household tasks, our bands fit seamlessly into your life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sizes -->
+    <section class="sizes">
+        <div class="container">
+            <h2 class="section-title">Find Your Perfect Size</h2>
+            <p style="text-align: center; color: #5a7575; max-width: 700px; margin: 0 auto 0;">Five sizes for every need, from fine baby hair to thick braids and everything in between.</p>
+            <div class="sizes-grid">
+                <div class="size-card">
+                    <div class="size-name">XS</div>
+                    <div class="size-label">Extra Small</div>
+                    <p class="size-use">Perfect for toddlers and very fine hair. Gentle hold for baby ponytails and tiny braids.</p>
+                </div>
+                <div class="size-card">
+                    <div class="size-name">S</div>
+                    <div class="size-label">Small</div>
+                    <p class="size-use">Ideal for kids and thin hair types. Great for school days, sports, and playtime.</p>
+                </div>
+                <div class="size-card">
+                    <div class="size-name">M</div>
+                    <div class="size-label">Medium</div>
+                    <p class="size-use">Our most versatile size. Works beautifully for average hair thickness and daily styling needs.</p>
+                </div>
+                <div class="size-card">
+                    <div class="size-name">L</div>
+                    <div class="size-label">Large</div>
+                    <p class="size-use">Made for thicker hair and secure updos. Perfect for braids, buns, and active lifestyles.</p>
+                </div>
+                <div class="size-card">
+                    <div class="size-name">XL</div>
+                    <div class="size-label">Extra Large</div>
+                    <p class="size-use">Maximum hold for voluminous styles, high buns, and thick, curly, or textured hair.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust - Parents -->
+    <section class="trust-section trust-parents">
+        <div class="container">
+            <h2 class="section-title">Why Parents Trust NaturaBands</h2>
+            <div class="trust-content">
+                <p style="text-align: center; color: #5a7575; margin-bottom: 30px; font-size: 1.1rem;">Your child's comfort and safety come first. That's why we never cut corners.</p>
+                <div class="trust-points">
+                    <div class="trust-point">
+                        <div class="trust-icon">🧸</div>
+                        <div class="trust-text">
+                            <h4>Gentle on Young Hair</h4>
+                            <p>No more tears from pulled hair. Our soft, natural rubber grips gently without tugging or snagging delicate strands.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <div class="trust-icon">🏥</div>
+                        <div class="trust-text">
+                            <h4>Hypoallergenic & Chemical-Free</h4>
+                            <p>Safe for sensitive skin and scalps. Zero synthetic additives, latex allergens minimized through our natural processing.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <div class="trust-icon">🎒</div>
+                        <div class="trust-text">
+                            <h4>Durable for Active Kids</h4>
+                            <p>Survives playground adventures, sports practice, and all-day wear without snapping or losing elasticity.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <div class="trust-icon">🌍</div>
+                        <div class="trust-text">
+                            <h4>Teaching Sustainability Early</h4>
+                            <p>Show your kids that caring for the planet can be part of everyday choices. Small lessons that last a lifetime.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust - Women -->
+    <section class="trust-section trust-women">
+        <div class="container">
+            <h2 class="section-title">Why Women Choose NaturaBands</h2>
+            <div class="trust-content">
+                <p style="text-align: center; color: #5a7575; margin-bottom: 30px; font-size: 1.1rem;">Designed for real life. Because your hair deserves better.</p>
+                <div class="trust-points">
+                    <div class="trust-point">
+                        <div class="trust-icon">💆‍♀️</div>
+                        <div class="trust-text">
+                            <h4>Zero Hair Damage</h4>
+                            <p>Smooth, even tension that holds all day without creasing, breakage, or those dreaded dents in your ponytail.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <div class="trust-icon">⏰</div>
+                        <div class="trust-text">
+                            <h4>All-Day Comfortable Hold</h4>
+                            <p>From morning coffee to evening workout, our bands stay secure without causing headaches or slipping loose.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <div class="trust-icon">🎨</div>
+                        <div class="trust-text">
+                            <h4>Versatile Styling</h4>
+                            <p>Whether you're creating messy buns, sleek ponytails, intricate braids, or quick top knots, we've got you covered.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <div class="trust-icon">🧘‍♀️</div>
+                        <div class="trust-text">
+                            <h4>Peace of Mind</h4>
+                            <p>Know exactly what you're putting in your hair. No mystery chemicals, no guilt about plastic waste. Just pure, natural comfort.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Community Says</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I've tried countless brands over the years, and these are hands down the gentlest on my hair. No more breakage, no more headaches. Plus, I love that they're eco-friendly. Finally, a guilt-free hair tie!"</p>
+                    <div class="testimonial-author">Sarah Mitchell</div>
+                    <div class="testimonial-role">Yoga Instructor & Mom</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"My daughter has super fine hair and most rubber bands would either slip out or pull too tight. These XS bands are perfect. She can wear them all day at school without any discomfort. As a mom, I feel good knowing they're safe and natural."</p>
+                    <div class="testimonial-author">Jessica Chen</div>
+                    <div class="testimonial-role">Mother of Two</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I have thick, curly hair and need bands that can handle it. The large size holds my hair perfectly through workouts, and they last so much longer than regular elastics. The fact that they're biodegradable is just the cherry on top."</p>
+                    <div class="testimonial-author">Amanda Rodriguez</div>
+                    <div class="testimonial-role">Fitness Trainer</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"My kids use these for everything - hair, craft projects, organizing their toys. I love that I'm not constantly throwing plastic elastics in the trash. They're durable, they work great, and they align with our family's values."</p>
+                    <div class="testimonial-author">Emily Patterson</div>
+                    <div class="testimonial-role">Homeschool Mom</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"As someone with sensitive skin, I'm always careful about what touches my body. These rubber bands don't irritate my scalp at all, and they hold my bun securely during 12-hour nursing shifts. They're a staple in my daily routine now."</p>
+                    <div class="testimonial-author">Priya Sharma</div>
+                    <div class="testimonial-role">Registered Nurse</div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I switched to NaturaBands six months ago and haven't looked back. They're comfortable, they last, and I feel better knowing my small daily choice is helping reduce plastic waste. Everyone I recommend them to becomes a repeat customer."</p>
+                    <div class="testimonial-author">Lauren Hayes</div>
+                    <div class="testimonial-role">Marketing Professional</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Package</h2>
+            <p style="text-align: center; color: #5a7575; margin-bottom: 10px; font-size: 1.1rem;">Stock up and save. All packages include free shipping.</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="package-name">Starter Pack</div>
+                    <div class="package-price">$12</div>
+                    <p class="package-desc">Perfect to try us out</p>
+                    <ul class="package-features">
+                        <li>50 rubber bands</li>
+                        <li>Choose 1 size</li>
+                        <li>Natural earth tones</li>
+                        <li>Biodegradable packaging</li>
+                        <li>Free shipping</li>
+                    </ul>
+                    <a href="#" class="btn-secondary">Get Started</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <span class="featured-badge">MOST POPULAR</span>
+                    <div class="package-name">Family Bundle</div>
+                    <div class="package-price">$28</div>
+                    <p class="package-desc">Best value for families</p>
+                    <ul class="package-features">
+                        <li>150 rubber bands</li>
+                        <li>Choose up to 3 sizes</li>
+                        <li>Natural earth tones</li>
+                        <li>Biodegradable packaging</li>
+                        <li>Free shipping</li>
+                        <li>Save 20%</li>
+                    </ul>
+                    <a href="#" class="cta-primary" style="display: inline-block; padding: 12px 35px; font-size: 1rem;">Shop Family Bundle</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="package-name">Complete Set</div>
+                    <div class="package-price">$45</div>
+                    <p class="package-desc">All sizes, maximum value</p>
+                    <ul class="package-features">
+                        <li>250 rubber bands</li>
+                        <li>All 5 sizes included</li>
+                        <li>Natural earth tones</li>
+                        <li>Biodegradable packaging</li>
+                        <li>Free shipping</li>
+                        <li>Save 25%</li>
+                    </ul>
+                    <a href="#" class="btn-secondary">Shop Complete Set</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Bundles & Packs</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Learn More</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Why Natural Rubber?</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Wholesale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Pinterest</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 NaturaBands. Made with care for your family and our planet.</p>
+                <p style="margin-top: 10px; font-size: 0.9rem;"><a href="#" style="color: #8a9a9a;">Privacy Policy</a> | <a href="#" style="color: #8a9a9a;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
